@@ -1,6 +1,6 @@
 function setup() {
   createCanvas(windowWidth, windowHeight);
-  song = loadSound("/CAPSULAS_MP3/cs06_31R3.mp3", loaded);
+  song = loadSound("./CAPSULAS_MP3/cs06_31R3.mp3", loaded);
   background(0);
   controladores();
 
